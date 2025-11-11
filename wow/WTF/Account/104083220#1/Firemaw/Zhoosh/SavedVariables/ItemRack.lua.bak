@@ -10,7 +10,6 @@ ItemRackUser = {
 ["Sets"] = {
 ["~CombatQueue"] = {
 ["equip"] = {
-[11] = "71216::52212::::::85:::::::::",
 },
 },
 ["~Unequip"] = {
@@ -19,42 +18,45 @@ ItemRackUser = {
 },
 },
 ["EnableQueues"] = "ON",
-["EnablePerSetQueues"] = "OFF",
+["Queues"] = {
+},
 ["Buttons"] = {
 {
 ["Top"] = 130.1776885986328,
 ["MainDock"] = "TOPLEFT",
-["MenuDock"] = "BOTTOMLEFT",
 ["Left"] = 690.8001098632812,
+["MenuDock"] = "BOTTOMLEFT",
 ["MenuOrient"] = "HORIZONTAL",
 },
 [6] = {
-["DockTo"] = 14,
 ["Side"] = "LEFT",
+["DockTo"] = 14,
 },
 [13] = {
-["DockTo"] = 8,
 ["Side"] = "LEFT",
+["DockTo"] = 8,
 },
 [15] = {
+["Side"] = "LEFT",
 ["DockTo"] = 1,
-["Side"] = "LEFT",
 },
-[8] = {
-["DockTo"] = 15,
+[17] = {
 ["Side"] = "LEFT",
+["DockTo"] = 16,
 },
 [14] = {
-["DockTo"] = 13,
 ["Side"] = "LEFT",
+["DockTo"] = 13,
 },
 [16] = {
 ["Top"] = 130.3558349609375,
+["MainDock"] = "TOPLEFT",
 ["Left"] = 563.6886596679688,
+["MenuDock"] = "BOTTOMLEFT",
 },
-[17] = {
-["DockTo"] = 16,
+[8] = {
 ["Side"] = "LEFT",
+["DockTo"] = 15,
 },
 },
 ["ItemsUsed"] = {
@@ -65,11 +67,10 @@ ItemRackUser = {
 ["Set"] = {
 },
 },
-["Alpha"] = 1,
+["EnableEvents"] = "ON",
 ["Hidden"] = {
 },
-["EnableEvents"] = "ON",
+["Alpha"] = 1,
 ["MenuScale"] = 0.85,
-["Queues"] = {
-},
+["EnablePerSetQueues"] = "OFF",
 }

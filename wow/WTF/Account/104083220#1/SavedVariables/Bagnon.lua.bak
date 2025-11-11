@@ -19,40 +19,29 @@ Bagnon_Sets = {
 ["gemColor"] = {
 },
 ["global"] = {
-["inventory"] = {
+["vault"] = {
 ["rules"] = {
+["sidebar"] = {
 "all",
-"all/normal",
-"all/trade",
-"all/reagent",
-"all/keys",
-"all/quiver",
-"equip",
-"equip/armor",
-"equip/weapon",
-"equip/trinket",
-"use",
-"use/consume",
-"use/enhance",
-"trade",
-"trade/goods",
-"trade/gem",
-"trade/glyph",
-"trade/recipe",
-"quest",
-"misc",
-"all/souls",
-"equip/ammo",
-"contain",
+"reagent",
+"consumable",
+"armor",
+"questitem",
+"miscellaneous",
 },
+},
+["borderColor"] = {
+},
+["color"] = {
+},
+["hiddenRules"] = {
+},
+},
+["inventory"] = {
+["y"] = 64.60234832763672,
+["x"] = -171.3798828125,
 ["point"] = "BOTTOMRIGHT",
-["hiddenBags"] = {
-false,
-false,
-false,
-false,
-[-2] = false,
-[0] = false,
+["borderColor"] = {
 },
 ["color"] = {
 0,
@@ -62,161 +51,55 @@ false,
 },
 ["hiddenRules"] = {
 },
-["y"] = 115.8018035888672,
-["x"] = -170.40234375,
-["borderColor"] = {
-},
-["lockedSlots"] = {
-},
-["filters"] = {
+["rules"] = {
+["sidebar"] = {
 "all",
 "normal",
 "trade",
 },
 },
-["vault"] = {
-["rules"] = {
-"all",
-"all/normal",
-"all/trade",
-"all/reagent",
-"all/keys",
-"all/quiver",
-"equip",
-"equip/armor",
-"equip/weapon",
-"equip/trinket",
-"use",
-"use/consume",
-"use/enhance",
-"trade",
-"trade/goods",
-"trade/gem",
-"trade/glyph",
-"trade/recipe",
-"quest",
-"misc",
-},
-["borderColor"] = {
-},
-["hiddenBags"] = {
-},
-["color"] = {
-},
-["lockedSlots"] = {
-},
-["hiddenRules"] = {
-},
-["filters"] = {
-"all",
-"reagent",
-"consumable",
-"armor",
-"questitem",
-"miscellaneous",
-},
 },
 ["guild"] = {
-["rules"] = {
-"all",
-"all/normal",
-"all/trade",
-"all/reagent",
-"all/keys",
-"all/quiver",
-"equip",
-"equip/armor",
-"equip/weapon",
-"equip/trinket",
-"use",
-"use/consume",
-"use/enhance",
-"trade",
-"trade/goods",
-"trade/gem",
-"trade/glyph",
-"trade/recipe",
-"quest",
-"misc",
-"all/souls",
-"equip/ammo",
-"contain",
-},
+["y"] = -187.9443359375,
+["x"] = 288.0002136230469,
 ["point"] = "TOPLEFT",
-["hiddenBags"] = {
+["borderColor"] = {
 },
 ["color"] = {
 },
 ["hiddenRules"] = {
 },
-["y"] = -187.9443359375,
-["x"] = 288.0002136230469,
-["borderColor"] = {
-},
-["lockedSlots"] = {
-},
-["filters"] = {
+["rules"] = {
+["sidebar"] = {
 "all",
 "reagent",
 "consumable",
 "armor",
 "questitem",
 "miscellaneous",
+},
 },
 },
 ["bank"] = {
 ["rules"] = {
-"all",
-"all/normal",
-"all/trade",
-"all/reagent",
-"all/keys",
-"all/quiver",
-"equip",
-"equip/armor",
-"equip/weapon",
-"equip/trinket",
-"use",
-"use/consume",
-"use/enhance",
-"trade",
-"trade/goods",
-"trade/gem",
-"trade/glyph",
-"trade/recipe",
-"quest",
-"misc",
-"all/souls",
-"equip/ammo",
-"contain",
-},
-["point"] = "TOPLEFT",
-["hiddenBags"] = {
-[11] = false,
-[7] = false,
-[8] = false,
-[6] = false,
-[9] = false,
-[5] = false,
-},
-["color"] = {
-},
-["hiddenRules"] = {
-},
-["y"] = -109.4876098632813,
-["x"] = 377.7818298339844,
-["borderColor"] = {
-},
-["lockedSlots"] = {
-},
-["showBags"] = true,
-["filters"] = {
+["sidebar"] = {
 "all",
 "player",
 "account",
 "questitem",
 "miscellaneous",
 "scrap",
+},
+},
+["point"] = "TOPRIGHT",
+["color"] = {
+},
+["hiddenRules"] = {
+},
+["y"] = -91.42138671875,
+["x"] = -630.217529296875,
+["showBags"] = true,
+["borderColor"] = {
 },
 },
 },
@@ -261,9 +144,9 @@ false,
 ["mineColor"] = {
 },
 ["latest"] = {
-["id"] = "11.1.5",
-["cooldown"] = 1742464540,
-["who"] = "Cursedox-Firemaw",
+["id"] = "11.1.28",
+["cooldown"] = 1753087209,
+["who"] = "Varjomestari-Firemaw",
 },
 ["version"] = "10.2.4",
 ["customRules"] = {

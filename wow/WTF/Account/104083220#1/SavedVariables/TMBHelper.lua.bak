@@ -508,10 +508,10 @@ ItemListsDB = {
 "42949",
 "Polished Spaulders of Valor",
 },
-[1712778933] = {
+[1740583779] = {
 "Zhoosh",
-"44149",
-"Arcanum of Torment",
+"68767",
+"Arcanum of the Wildhammer",
 },
 [1717698694] = {
 "Zhoosh",
@@ -538,30 +538,30 @@ ItemListsDB = {
 "62346",
 "Greater Inscription of Shattered Crystal",
 },
-[1718008977] = {
-"Retool",
-"42991",
-"Swift Hand of Justice",
-},
-[1687877207] = {
+[1714634061] = {
 "Zhoosh",
-"48689",
-"Stained Shadowcraft Tunic",
+"44133",
+"Greater Inscription of the Axe",
+},
+[1687877571] = {
+"Zhooshcat",
+"44103",
+"Exceptional Stormshroud Shoulders",
+},
+[1697015180] = {
+"Zhoosh",
+"44115",
+"Wintergrasp Commendation",
 },
 [1741350996] = {
 "Zhoosh",
 "62346",
 "Greater Inscription of Shattered Crystal",
 },
-[1714490571] = {
-"Retool",
-"44098",
-"Inherited Insignia of the Alliance",
-},
-[1718008941] = {
-"Retool",
-"42946",
-"Charmed Ancient Bone Bow",
+[1714467723] = {
+"Zhoosh",
+"44115",
+"Wintergrasp Commendation",
 },
 [1687878014] = {
 "Soossi",
@@ -578,17 +578,12 @@ ItemListsDB = {
 "68766",
 "Arcanum of the Ramkahen",
 },
-[1681465752] = {
-"Gnomlyfanz",
-"44103",
-"Exceptional Stormshroud Shoulders",
+[1682496872] = {
+"Zhoosh",
+"42947",
+"Dignified Headmaster's Charge",
 },
 [1697015190] = {
-"Zhoosh",
-"44115",
-"Wintergrasp Commendation",
-},
-[1697015198] = {
 "Zhoosh",
 "44115",
 "Wintergrasp Commendation",
@@ -598,10 +593,15 @@ ItemListsDB = {
 "48677",
 "Champion's Deathdealer Breastplate",
 },
-[1703860311] = {
+[1697015198] = {
 "Zhoosh",
-"44133",
-"Greater Inscription of the Axe",
+"44115",
+"Wintergrasp Commendation",
+},
+[1718008989] = {
+"Retool",
+"42944",
+"Balanced Heartseeker",
 },
 [1680770431] = {
 "Zhoosh",
@@ -613,127 +613,127 @@ ItemListsDB = {
 "61937",
 "Stained Shadowcraft Cap",
 },
-[1714467717] = {
+[1718693318] = {
 "Zhoosh",
-"44115",
-"Wintergrasp Commendation",
-},
-[1714469433] = {
-"Zhoosh",
-"44115",
-"Wintergrasp Commendation",
-},
-[1697021087] = {
-"Zhoosh",
-"44115",
-"Wintergrasp Commendation",
-},
-[1718622397] = {
-"Getdotted",
-"42992",
-"Discerning Eye of the Beast",
-},
-[1710493159] = {
-"Gnomlyfanz",
-"48689",
-"Stained Shadowcraft Tunic",
-},
-[1682591989] = {
-"Gnomlyfanz",
-"42947",
-"Dignified Headmaster's Charge",
-},
-[1703245398] = {
-"Zhoosh",
-"44149",
-"Arcanum of Torment",
-},
-[1681466481] = {
-"Gnomlyfanz",
-"42945",
-"Venerable Dal'Rend's Sacred Charge",
-},
-[1718693324] = {
-"Zhoosh",
-"62040",
-"Ancient Bloodmoon Cloak",
-},
-[1714489126] = {
-"Retool",
-"44115",
-"Wintergrasp Commendation",
+"61958",
+"Tattered Dreadmist Mask",
 },
 [1682591987] = {
 "Gnomlyfanz",
 "48691",
 "Tattered Dreadmist Robe",
 },
-[1718693318] = {
+[1697021087] = {
 "Zhoosh",
-"61958",
-"Tattered Dreadmist Mask",
+"44115",
+"Wintergrasp Commendation",
+},
+[1714489126] = {
+"Retool",
+"44115",
+"Wintergrasp Commendation",
+},
+[1718693324] = {
+"Zhoosh",
+"62040",
+"Ancient Bloodmoon Cloak",
+},
+[1681466481] = {
+"Gnomlyfanz",
+"42945",
+"Venerable Dal'Rend's Sacred Charge",
+},
+[1703245398] = {
+"Zhoosh",
+"44149",
+"Arcanum of Torment",
+},
+[1682591989] = {
+"Gnomlyfanz",
+"42947",
+"Dignified Headmaster's Charge",
+},
+[1710493159] = {
+"Gnomlyfanz",
+"48689",
+"Stained Shadowcraft Tunic",
+},
+[1718622397] = {
+"Getdotted",
+"42992",
+"Discerning Eye of the Beast",
+},
+[1714469433] = {
+"Zhoosh",
+"44115",
+"Wintergrasp Commendation",
+},
+[1714467717] = {
+"Zhoosh",
+"44115",
+"Wintergrasp Commendation",
 },
 [1714467721] = {
 "Zhoosh",
 "44115",
 "Wintergrasp Commendation",
 },
-[1718008989] = {
-"Retool",
-"42944",
-"Balanced Heartseeker",
+[1703860311] = {
+"Zhoosh",
+"44133",
+"Greater Inscription of the Axe",
 },
 [1714467729] = {
 "Zhoosh",
 "44115",
 "Wintergrasp Commendation",
 },
-[1682496872] = {
-"Zhoosh",
-"42947",
-"Dignified Headmaster's Charge",
+[1681465752] = {
+"Gnomlyfanz",
+"44103",
+"Exceptional Stormshroud Shoulders",
 },
 [1718008918] = {
 "Retool",
 "42950",
 "Champion Herod's Shoulder",
 },
-[1714467723] = {
-"Zhoosh",
-"44115",
-"Wintergrasp Commendation",
+[1718008941] = {
+"Retool",
+"42946",
+"Charmed Ancient Bone Bow",
 },
-[1697015180] = {
-"Zhoosh",
-"44115",
-"Wintergrasp Commendation",
+[1714490571] = {
+"Retool",
+"44098",
+"Inherited Insignia of the Alliance",
 },
-[1687877571] = {
-"Zhooshcat",
-"44103",
-"Exceptional Stormshroud Shoulders",
-},
-[1714634061] = {
+[1687877207] = {
 "Zhoosh",
-"44133",
-"Greater Inscription of the Axe",
+"48689",
+"Stained Shadowcraft Tunic",
+},
+[1718008977] = {
+"Retool",
+"42991",
+"Swift Hand of Justice",
 },
 [1682591988] = {
 "Gnomlyfanz",
 "42992",
 "Discerning Eye of the Beast",
 },
-[1740583779] = {
+[1712778933] = {
 "Zhoosh",
-"68767",
-"Arcanum of the Wildhammer",
+"44149",
+"Arcanum of Torment",
 },
 },
-["displayOS"] = true,
-["displayWishes"] = true,
-["showMemberNotes"] = false,
-["onlyRaidMembers"] = false,
 ["displayPrios"] = true,
+["displayWishes"] = true,
+["onlyRaidMembers"] = false,
+["showMemberNotes"] = false,
+["displayOS"] = true,
 ["onlyInRaid"] = false,
 }
 TMBDB = {
@@ -745,25 +745,25 @@ TMBDB = {
 ["Pizzaz - Firemaw"] = "Pizzaz - Firemaw",
 ["Zhoosh - Firemaw"] = "Zhoosh - Firemaw",
 ["Facerolclass - Firemaw"] = "Facerolclass - Firemaw",
-["Wowgreat - Golemagg"] = "Wowgreat - Golemagg",
+["Gnomlyfanz - Firemaw"] = "Gnomlyfanz - Firemaw",
 ["Zhooshcat - Firemaw"] = "Zhooshcat - Firemaw",
 ["Retool - Golemagg"] = "Retool - Golemagg",
-["Gankzter - Firemaw"] = "Gankzter - Firemaw",
-["Blinkzter - Firemaw"] = "Blinkzter - Firemaw",
+["Areenamaster - Golemagg"] = "Areenamaster - Golemagg",
+["Fernetti - Mograine"] = "Fernetti - Mograine",
 ["Zhuzh - Gehennas"] = "Zhuzh - Gehennas",
-["Getgot - Mograine"] = "Getgot - Mograine",
 ["Melonman - Golemagg"] = "Melonman - Golemagg",
+["Getgot - Mograine"] = "Getgot - Mograine",
 ["Igniass - Golemagg"] = "Igniass - Golemagg",
-["Bootybaymilf - Mograine"] = "Bootybaymilf - Mograine",
-["Monsoony - Firemaw"] = "Monsoony - Firemaw",
+["Bankzter - Firemaw"] = "Bankzter - Firemaw",
 ["Areenamaster - Mandokir"] = "Areenamaster - Mandokir",
+["Monsoony - Firemaw"] = "Monsoony - Firemaw",
 ["Areenamaster - Venoxis"] = "Areenamaster - Venoxis",
 ["Igankyoulol - Firemaw"] = "Igankyoulol - Firemaw",
-["Bankzter - Firemaw"] = "Bankzter - Firemaw",
+["Bootybaymilf - Mograine"] = "Bootybaymilf - Mograine",
 ["Soossi - Firemaw"] = "Soossi - Firemaw",
-["Fernetti - Mograine"] = "Fernetti - Mograine",
-["Areenamaster - Golemagg"] = "Areenamaster - Golemagg",
-["Gnomlyfanz - Firemaw"] = "Gnomlyfanz - Firemaw",
+["Blinkzter - Firemaw"] = "Blinkzter - Firemaw",
+["Gankzter - Firemaw"] = "Gankzter - Firemaw",
+["Wowgreat - Golemagg"] = "Wowgreat - Golemagg",
 },
 ["profiles"] = {
 ["Worsé - Gehennas"] = {
@@ -780,46 +780,46 @@ TMBDB = {
 },
 ["Facerolclass - Firemaw"] = {
 },
-["Wowgreat - Golemagg"] = {
+["Gnomlyfanz - Firemaw"] = {
+["minimap"] = {
+["minimapPos"] = 147.0405400903877,
+},
 },
 ["Zhooshcat - Firemaw"] = {
 },
 ["Retool - Golemagg"] = {
 },
-["Gankzter - Firemaw"] = {
+["Areenamaster - Golemagg"] = {
 },
-["Blinkzter - Firemaw"] = {
+["Fernetti - Mograine"] = {
 },
 ["Zhuzh - Gehennas"] = {
 },
-["Getgot - Mograine"] = {
-},
 ["Melonman - Golemagg"] = {
+},
+["Getgot - Mograine"] = {
 },
 ["Igniass - Golemagg"] = {
 },
-["Bootybaymilf - Mograine"] = {
-},
-["Monsoony - Firemaw"] = {
+["Bankzter - Firemaw"] = {
 },
 ["Areenamaster - Mandokir"] = {
+},
+["Monsoony - Firemaw"] = {
 },
 ["Areenamaster - Venoxis"] = {
 },
 ["Igankyoulol - Firemaw"] = {
 },
-["Bankzter - Firemaw"] = {
+["Bootybaymilf - Mograine"] = {
 },
 ["Soossi - Firemaw"] = {
 },
-["Fernetti - Mograine"] = {
+["Blinkzter - Firemaw"] = {
 },
-["Areenamaster - Golemagg"] = {
+["Gankzter - Firemaw"] = {
 },
-["Gnomlyfanz - Firemaw"] = {
-["minimap"] = {
-["minimapPos"] = 147.0405400903877,
-},
+["Wowgreat - Golemagg"] = {
 },
 },
 }

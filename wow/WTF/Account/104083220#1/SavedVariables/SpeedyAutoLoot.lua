@@ -1,5 +1,5 @@
 
 SpeedyAutoLootDB = {
-	["global"] = {
-	},
+["global"] = {
+},
 }

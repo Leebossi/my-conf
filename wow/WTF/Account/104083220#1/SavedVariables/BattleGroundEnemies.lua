@@ -8,9 +8,12 @@ BattleGroundEnemiesDB = {
 ["Wowgreat - Golemagg"] = "Default",
 ["Monsoony - Firemaw"] = "Default",
 ["Facerolclass - Firemaw"] = "Default",
-["Gnomlyfanz - Firemaw"] = "Default",
-["Zhoosh - Firemaw"] = "Default",
 ["Retool - Golemagg"] = "Default",
+["Zhoosh - Firemaw"] = "Default",
+["Zhoosh - Gehennas"] = "Default",
+["Blinkzter - Firemaw"] = "Default",
+["Zhooshcat - Firemaw"] = "Default",
+["Gnomlyfanz - Firemaw"] = "Default",
 },
 ["profiles"] = {
 ["Default"] = {

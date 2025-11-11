@@ -5,9 +5,11 @@ TellMeWhenDB = {
 ["WpnEnchDurs"] = {
 ["Instant Poison"] = 3600,
 ["Crippling Poison"] = 3600,
+["Mind Numbing Poison"] = 3600,
 ["Deadly Poison"] = 3600,
 ["Wound Poison"] = 3600,
 ["Use: Summon Pumpkin Soldiers to burn your foes."] = 89,
+["Use: Slows your falling speed for 15 sec."] = 3600,
 },
 },
 },
@@ -36,6 +38,7 @@ TellMeWhenDB = {
 {
 ["GUID"] = "TMW:group:1ckUw1CCLiug",
 ["Scale"] = 1,
+["Role"] = 0,
 ["Columns"] = 2,
 ["Icons"] = {
 {
@@ -118,7 +121,7 @@ nil,
 },
 ["NumGroups"] = 1,
 },
-["Version"] = 11010001,
+["Version"] = 11010901,
 ["profileKeys"] = {
 ["Worsé - Gehennas"] = "Worsé - Gehennas",
 ["Arenamasterr - Gehennas"] = "Arenamasterr - Gehennas",
@@ -127,21 +130,22 @@ nil,
 ["Gankzta - Firemaw"] = "Gankzta - Firemaw",
 ["Zhoosh - Firemaw"] = "Zhoosh - Firemaw",
 ["Facerolclass - Firemaw"] = "Facerolclass - Firemaw",
-["Ninjaboi - Mograine"] = "Ninjaboi - Mograine",
 ["Wowgreat - Golemagg"] = "Wowgreat - Golemagg",
+["Ninjaboi - Mograine"] = "Ninjaboi - Mograine",
 ["Gankzter - Firemaw"] = "Gankzter - Firemaw",
+["Fernetti - Mograine"] = "Fernetti - Mograine",
 ["Zhooshcat - Firemaw"] = "Zhooshcat - Firemaw",
 ["Gnomlyfanz - Firemaw"] = "Gnomlyfanz - Firemaw",
-["Fernetti - Mograine"] = "Fernetti - Mograine",
-["Areenamaster - Golemagg"] = "Areenamaster - Golemagg",
-["Zhuzh - Gehennas"] = "Zhuzh - Gehennas",
+["Retool - Golemagg"] = "Retool - Golemagg",
 ["Bootybaymilf - Mograine"] = "Bootybaymilf - Mograine",
+["Zhuzh - Gehennas"] = "Zhuzh - Gehennas",
+["Areenamaster - Golemagg"] = "Areenamaster - Golemagg",
 ["Getgot - Mograine"] = "Getgot - Mograine",
 ["Igniass - Golemagg"] = "Igniass - Golemagg",
-["Retool - Golemagg"] = "Retool - Golemagg",
 ["Melonman - Golemagg"] = "Melonman - Golemagg",
 ["Areenamaster - Mandokir"] = "Areenamaster - Mandokir",
 ["Monsoony - Firemaw"] = "Monsoony - Firemaw",
+["Zhoosh - Gehennas"] = "Zhoosh - Gehennas",
 ["Igankyoulol - Firemaw"] = "Igankyoulol - Firemaw",
 ["Bankzter - Firemaw"] = "Bankzter - Firemaw",
 ["Soossi - Firemaw"] = "Soossi - Firemaw",
@@ -260,7 +264,7 @@ nil,
 },
 ["Getdotted - Firemaw"] = {
 ["Locked"] = true,
-["Version"] = 11010001,
+["Version"] = 11010901,
 ["Groups"] = {
 {
 ["Icons"] = {
@@ -315,6 +319,7 @@ nil,
 },
 ["Zhoosh - Mograine"] = {
 ["Locked"] = true,
+["Version"] = 102000,
 ["Groups"] = {
 {
 ["GUID"] = "TMW:group:1a2WQ5TmhT7g",
@@ -1484,7 +1489,6 @@ nil,
 },
 },
 ["NumGroups"] = 4,
-["Version"] = 102000,
 },
 ["Gankzta - Firemaw"] = {
 ["Version"] = 100900,
@@ -1541,12 +1545,13 @@ nil,
 },
 },
 ["Zhoosh - Firemaw"] = {
-["Version"] = 11010001,
-["NumGroups"] = 6,
 ["Groups"] = {
 {
-["View"] = "bar",
+["GUID"] = "TMW:group:1a2XMtmAuaC0",
 ["Strata"] = "HIGH",
+["Point"] = {
+["y"] = -129.9,
+},
 ["Scale"] = 1.631000876426697,
 ["Rows"] = 3,
 ["TextureName"] = "Blizzard",
@@ -1555,7 +1560,6 @@ nil,
 [182] = false,
 [181] = false,
 },
-["OnlyInCombat"] = true,
 ["Columns"] = 1,
 ["Icons"] = {
 {
@@ -1578,7 +1582,7 @@ nil,
 ["Type"] = "buff",
 ["BarDisplay_ClassColor"] = true,
 ["Enabled"] = true,
-["Name"] = "Recuperate",
+["Name"] = "Recuperate; Envenom",
 ["TimerBar_EnableColors"] = true,
 ["States"] = {
 {
@@ -1591,10 +1595,11 @@ nil,
 },
 },
 {
+["Unit"] = "player; target",
 ["Type"] = "buff",
 ["BarDisplay_ClassColor"] = true,
 ["Enabled"] = true,
-["Name"] = "Shadow Dance",
+["Name"] = "Shadow Dance; Subterfuge; Vendetta",
 ["TimerBar_EnableColors"] = true,
 ["States"] = {
 {
@@ -1625,27 +1630,23 @@ nil,
 ["SizeY"] = 14.7,
 },
 },
-["GUID"] = "TMW:group:1a2XMtmAuaC0",
-["Point"] = {
-["y"] = -129.7,
-},
+["View"] = "bar",
 },
 {
-["Point"] = {
-["y"] = -67.16571359339643,
-["x"] = -0.3331405692405728,
-},
 ["Scale"] = 2.134215831756592,
 ["TextureName"] = "Blizzard",
-["TimerBar_EnableColors"] = true,
+["EnabledSpecs"] = {
+[182] = false,
+[181] = false,
+},
 ["GUID"] = "TMW:group:1a4Riw8LoX3a",
 ["Columns"] = 6,
 ["Icons"] = {
 {
 ["ShowTimer"] = true,
 ["Type"] = "buff",
-["ShowTimerText"] = true,
 ["Name"] = "Heroism; Time Warp",
+["ShowTimerText"] = true,
 ["Enabled"] = true,
 ["States"] = {
 {
@@ -1682,8 +1683,8 @@ nil,
 ["Unit"] = "target",
 ["OnlyMine"] = true,
 ["Type"] = "buff",
-["Name"] = "Rupture",
 ["ShowTimerText"] = true,
+["Name"] = "Rupture",
 ["States"] = {
 {
 },
@@ -1713,7 +1714,7 @@ nil,
 ["Unit"] = "target",
 ["OnlyMine"] = true,
 ["Type"] = "buff",
-["Name"] = "Find Weakness",
+["Name"] = "Find Weakness; ReducedArmor; Vendetta",
 ["ShowTimerText"] = true,
 ["States"] = {
 {
@@ -1728,9 +1729,10 @@ nil,
 },
 {
 ["ShowTimer"] = true,
+["Unit"] = "target",
 ["Type"] = "buff",
+["Name"] = "Vendetta",
 ["ShowTimerText"] = true,
-["Name"] = "Future on Fire; Fiery Devastation; Master of Flames",
 ["Enabled"] = true,
 ["SettingsPerView"] = {
 ["icon"] = {
@@ -1752,8 +1754,8 @@ nil,
 {
 ["ShowTimer"] = true,
 ["Type"] = "buff",
-["Name"] = "Landslide",
 ["ShowTimerText"] = true,
+["Name"] = "Shadows of the Destroyer",
 ["Enabled"] = true,
 ["States"] = {
 {
@@ -1883,21 +1885,21 @@ nil,
 ["SizeY"] = 10.8,
 },
 },
-["EnabledSpecs"] = {
-[181] = false,
-[182] = false,
+["Point"] = {
+["y"] = -67.16571359339643,
+["x"] = -0.3331405692405728,
 },
+["TimerBar_EnableColors"] = true,
 },
 {
 ["View"] = "barv",
-["Point"] = {
-["y"] = 16.26330420768507,
-["x"] = -135.3829219049752,
-},
 ["Scale"] = 1.684437274932861,
 ["EnabledSpecs"] = {
-[181] = false,
 [183] = false,
+[259] = false,
+[260] = false,
+[261] = false,
+[181] = false,
 },
 ["Columns"] = 1,
 ["Icons"] = {
@@ -1958,6 +1960,10 @@ nil,
 },
 },
 ["GUID"] = "TMW:group:1a952mv9wV7Q",
+["Point"] = {
+["y"] = 16.26330420768507,
+["x"] = -135.3829219049752,
+},
 },
 {
 ["Scale"] = 3.292812585830689,
@@ -1967,8 +1973,8 @@ nil,
 {
 ["ShowTimer"] = true,
 ["Type"] = "cooldown",
-["ShowTimerText"] = true,
 ["Name"] = "Tricks of the Trade",
+["ShowTimerText"] = true,
 ["Enabled"] = true,
 ["States"] = {
 {
@@ -2020,7 +2026,7 @@ nil,
 ["Type"] = "GROUP2",
 ["BitFlags"] = 6,
 },
-["n"] = 1,
+["n"] = 2,
 },
 ["GUID"] = "TMW:group:1dMn=p3c7kEr",
 ["Point"] = {
@@ -2033,6 +2039,8 @@ nil,
 ["EnabledSpecs"] = {
 [183] = false,
 [182] = false,
+[259] = false,
+[261] = false,
 },
 ["OnlyInCombat"] = true,
 ["Columns"] = 5,
@@ -2041,8 +2049,8 @@ nil,
 ["ShowTimer"] = true,
 ["OnlyMine"] = true,
 ["Type"] = "buff",
-["Name"] = "Slice and Dice",
 ["ShowTimerText"] = true,
+["Name"] = "Slice and Dice",
 ["HideIfNoUnits"] = true,
 ["States"] = {
 {
@@ -2070,8 +2078,8 @@ nil,
 {
 ["Type"] = "DEBUFFSTACKS",
 ["Checked"] = true,
-["Operator"] = "<",
 ["Unit"] = "target",
+["Operator"] = "<",
 ["Name"] = "Revealing Strike",
 ["Level"] = 1,
 },
@@ -2090,8 +2098,8 @@ nil,
 {
 ["ShowTimer"] = true,
 ["Type"] = "cooldown",
-["Name"] = "Adrenaline Rush",
 ["ShowTimerText"] = true,
+["Name"] = "Adrenaline Rush",
 ["Enabled"] = true,
 ["States"] = {
 {
@@ -2149,13 +2157,9 @@ nil,
 },
 },
 {
-["GUID"] = "TMW:group:1dqgRiIask89",
-["Point"] = {
-["y"] = -86.3123860410198,
-["x"] = -216.9576595476952,
-},
+["View"] = "bar",
 ["Scale"] = 1.33777642250061,
-["Rows"] = 3,
+["Rows"] = 4,
 ["TimerBar_EnableColors"] = true,
 ["Columns"] = 1,
 ["Icons"] = {
@@ -2202,6 +2206,9 @@ nil,
 },
 },
 {
+["Type"] = "buff",
+["Enabled"] = true,
+["Name"] = "Velocity",
 ["States"] = {
 {
 },
@@ -2263,11 +2270,29 @@ nil,
 ["SizeX"] = 136.4115447998047,
 },
 },
-["View"] = "bar",
+["GUID"] = "TMW:group:1dqgRiIask89",
+["Point"] = {
+["y"] = -75.68112993750418,
+["x"] = -218.0206173113671,
+},
 },
 {
+["GUID"] = "TMW:group:1duOh3uM2IHR",
+["Scale"] = 3.891842842102051,
+["Columns"] = 1,
 ["Icons"] = {
 {
+["Type"] = "buff",
+["Enabled"] = true,
+["Name"] = "Fury of the Destroyer",
+["Events"] = {
+{
+["Type"] = "Sound",
+["Sound"] = "Wicked Male Laugh",
+["Event"] = "OnStart",
+},
+["n"] = 1,
+},
 ["States"] = {
 {
 },
@@ -2356,13 +2381,20 @@ nil,
 },
 },
 },
+["Point"] = {
+["y"] = -44.73178250759765,
+["point"] = "TOP",
+["relativePoint"] = "TOP",
 },
 },
+},
+["NumGroups"] = 7,
+["Version"] = 11010901,
 ["Locked"] = true,
 },
 ["Facerolclass - Firemaw"] = {
 ["Locked"] = true,
-["Version"] = 110401,
+["Version"] = 11010201,
 ["Groups"] = {
 {
 ["GUID"] = "TMW:group:1aY2QJqgul3V",
@@ -2421,6 +2453,60 @@ nil,
 },
 },
 },
+["Wowgreat - Golemagg"] = {
+["Version"] = 110401,
+["Groups"] = {
+{
+["Icons"] = {
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+},
+["GUID"] = "TMW:group:1crsH7QO99U=",
+},
+},
+},
 ["Ninjaboi - Mograine"] = {
 ["Locked"] = true,
 ["Version"] = 100900,
@@ -2476,63 +2562,9 @@ nil,
 },
 },
 },
-["Wowgreat - Golemagg"] = {
-["Version"] = 110401,
-["Groups"] = {
-{
-["Icons"] = {
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-},
-["GUID"] = "TMW:group:1crsH7QO99U=",
-},
-},
-},
 ["Gankzter - Firemaw"] = {
 ["Locked"] = true,
-["Version"] = 11010001,
+["Version"] = 11010801,
 ["Groups"] = {
 {
 ["GUID"] = "TMW:group:1cH9CzlfbRdp",
@@ -2591,8 +2623,63 @@ nil,
 },
 },
 },
+["Fernetti - Mograine"] = {
+["Version"] = 102401,
+["Groups"] = {
+{
+["Icons"] = {
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+},
+["GUID"] = "TMW:group:1a4EDypZRCgE",
+},
+},
+},
 ["Zhooshcat - Firemaw"] = {
-["Version"] = 101100,
+["Locked"] = true,
+["Version"] = 11010201,
 ["Groups"] = {
 {
 ["GUID"] = "TMW:group:1aclUz8xop4o",
@@ -2642,12 +2729,18 @@ nil,
 },
 },
 },
+["Point"] = {
+["y"] = 56.11118316650391,
+["x"] = -4.266571044921875,
+["point"] = "BOTTOM",
+["relativePoint"] = "BOTTOM",
+},
 },
 },
 },
 ["Gnomlyfanz - Firemaw"] = {
 ["Locked"] = true,
-["Version"] = 11010001,
+["Version"] = 11010901,
 ["Groups"] = {
 {
 ["GUID"] = "TMW:group:1a4Q4XFVJGVH",
@@ -2706,10 +2799,12 @@ nil,
 },
 },
 },
-["Fernetti - Mograine"] = {
-["Version"] = 102401,
+["Retool - Golemagg"] = {
+["Locked"] = true,
+["Version"] = 11010101,
 ["Groups"] = {
 {
+["GUID"] = "TMW:group:1b0qO1xbLTui",
 ["Icons"] = {
 {
 ["States"] = {
@@ -2756,114 +2851,11 @@ nil,
 },
 },
 },
-["GUID"] = "TMW:group:1a4EDypZRCgE",
-},
-},
-},
-["Areenamaster - Golemagg"] = {
-["Version"] = 102301,
-["Groups"] = {
-{
-["GUID"] = "TMW:group:1buDEfwWbHGy",
-["Icons"] = {
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-},
-},
-},
-},
-["Zhuzh - Gehennas"] = {
-["Version"] = 101600,
-["Groups"] = {
-{
-["GUID"] = "TMW:group:1b2ro8dzzwGT",
-["Icons"] = {
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
+["Point"] = {
+["y"] = 49.3555793762207,
+["x"] = 21.33334350585938,
+["point"] = "BOTTOM",
+["relativePoint"] = "BOTTOM",
 },
 },
 },
@@ -2922,6 +2914,114 @@ nil,
 ["Point"] = {
 ["y"] = -25.77780151367188,
 ["x"] = 153.7777709960938,
+},
+},
+},
+},
+["Zhuzh - Gehennas"] = {
+["Version"] = 101600,
+["Groups"] = {
+{
+["GUID"] = "TMW:group:1b2ro8dzzwGT",
+["Icons"] = {
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+},
+},
+},
+},
+["Areenamaster - Golemagg"] = {
+["Version"] = 102301,
+["Groups"] = {
+{
+["GUID"] = "TMW:group:1buDEfwWbHGy",
+["Icons"] = {
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
 },
 },
 },
@@ -3042,70 +3142,9 @@ nil,
 },
 },
 },
-["Retool - Golemagg"] = {
-["Locked"] = true,
-["Version"] = 110401,
-["Groups"] = {
-{
-["GUID"] = "TMW:group:1b0qO1xbLTui",
-["Icons"] = {
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-{
-["States"] = {
-{
-},
-nil,
-{
-},
-{
-},
-},
-},
-},
-["Point"] = {
-["y"] = 49.3555793762207,
-["x"] = 21.33334350585938,
-["point"] = "BOTTOM",
-["relativePoint"] = "BOTTOM",
-},
-},
-},
-},
 ["Melonman - Golemagg"] = {
 ["Locked"] = true,
-["Version"] = 110401,
+["Version"] = 11010401,
 ["Groups"] = {
 {
 ["GUID"] = "TMW:group:1bVnCZVwSkSx",
@@ -3268,6 +3307,60 @@ nil,
 },
 },
 ["GUID"] = "TMW:group:1bsYDKptEhpO",
+},
+},
+},
+["Zhoosh - Gehennas"] = {
+["Version"] = 11010001,
+["Groups"] = {
+{
+["GUID"] = "TMW:group:1dunJ7Lhmhb8",
+["Icons"] = {
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+{
+["States"] = {
+{
+},
+nil,
+{
+},
+{
+},
+},
+},
+},
 },
 },
 },
@@ -3443,7 +3536,7 @@ nil,
 },
 ["Blinkzter - Firemaw"] = {
 ["Locked"] = true,
-["Version"] = 11001001,
+["Version"] = 11010101,
 ["Groups"] = {
 {
 ["Icons"] = {

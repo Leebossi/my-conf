@@ -38,3 +38,5 @@ Capping_Options: enabled
 Blizzard_CombatText: enabled
 RXPGuides: disabled
 MinimalArchaeology: disabled
+Bagnon: enabled
+BagBrother: enabled

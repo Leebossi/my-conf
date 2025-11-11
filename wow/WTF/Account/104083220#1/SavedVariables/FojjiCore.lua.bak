@@ -1,6 +1,3 @@
 
 FTSavedVars = {
 }
-FojjiSkipWTF = {
-["skip"] = true,
-}

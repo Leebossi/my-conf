@@ -1,4 +1,9 @@
-VER 3 0000000000000041 " " "INV_MISC_QUESTIONMARK"
+VER 3 0000000000000078 " " "134400"
+#showtooltip Shadowstep
+/cast shadowstep
+/cast burst of speed
+END
+VER 3 0000000000000079 " " "INV_Misc_QuestionMark"
 #showtooltip
 /stopmacro [flying]
 /dismount [mounted]
@@ -12,8 +17,18 @@ VER 3 000000000000004C " " "INV_MISC_QUESTIONMARK"
 /target dancing flames
 /dance
 END
+VER 3 0000000000000041 " " "INV_MISC_QUESTIONMARK"
+#showtooltip
+/stopmacro [flying]
+/dismount [mounted]
+/use [swimming] Abyssal Seahorse
+/use [noflyable] Fiery Warhorse
+/use [nomounted][flyable] Invincible
+END
 VER 3 000000000000003E " belt" "INV_MISC_QUESTIONMARK"
 #showtooltip 6
+/cancelaura burst of speed
+/cancelaura sprint
 /use 6
 END
 VER 3 0000000000000040 " boots" "INV_MISC_QUESTIONMARK"
@@ -22,9 +37,23 @@ VER 3 0000000000000040 " boots" "INV_MISC_QUESTIONMARK"
 END
 VER 3 000000000000004D " cape" "INV_MISC_QUESTIONMARK"
 #showtooltip 15
+/cancelaura Nitro boosts
+/cancelaura Rocket Boots Engaged
 /use 15
 END
-VER 3 0000000000000054 " dps" "INV_MISC_QUESTIONMARK"
+VER 3 000000000000007A " cape" "INV_Misc_QuestionMark"
+#showtooltip 15
+/use 15
+END
+VER 3 000000000000007B " dps" "INV_Misc_QuestionMark"
+#showtooltip Tricks of the trade
+/cast [target=party2] tricks of the trade
+END
+VER 3 000000000000006B " dps" "INV_Misc_QuestionMark"
+#showtooltip Tricks of the trade
+/cast [target=Omppupomppu] tricks of the trade
+END
+VER 3 000000000000006E " dps" "INV_Misc_QuestionMark"
 #showtooltip Tricks of the trade
 /cast [target=party1] tricks of the trade
 END
@@ -37,23 +66,35 @@ VER 3 000000000000003F " PM" "132092"
 /cast Premeditation
 /cast Cheap Shot
 END
-VER 3 0000000000000068 " tank" "INV_Misc_QuestionMark"
-#showtooltip Tricks of the trade
-/cast [target=Aleksei] tricks of the trade
-END
-VER 3 0000000000000067 " tank" "INV_Misc_QuestionMark"
-#showtooltip Tricks of the trade
-/cast [target=Dethivitus] tricks of the trade
-END
-VER 3 000000000000004E " tank" "INV_MISC_QUESTIONMARK"
+VER 3 000000000000006A " tank" "INV_Misc_QuestionMark"
 #showtooltip Tricks of the trade
 /cast [target=] tricks of the trade
 END
-VER 3 0000000000000020 "1v1" "132091"
+VER 3 000000000000007C " tank" "INV_Misc_QuestionMark"
+#showtooltip Tricks of the trade
+/cast [target=Aleksei] tricks of the trade
+END
+VER 3 0000000000000067 " tank1" "134400"
+#showtooltip Tricks of the trade
+/cast [target=Pienikulli] tricks of the trade
+END
+VER 3 0000000000000075 " tank1" "INV_Misc_QuestionMark"
+#showtooltip Tricks of the trade
+/cast [target=Dethivitus] tricks of the trade
+END
+VER 3 0000000000000068 " tank2" "134400"
+#showtooltip Tricks of the trade
+/cast [target=Tehopekka] tricks of the trade
+END
+VER 3 000000000000007D "1v1" "132091"
 /s 1 Š 2 ä 1 Š 2 Š 1 1 €
 /chicken
 END
 VER 3 0000000000000060 "A1" "134400"
+#showtooltip Blind
+/cast [target=arena1] blind
+END
+VER 3 000000000000006C "A1" "INV_Misc_QuestionMark"
 #showtooltip Shadowstep
 /cast [target=arena1] shadowstep
 /cast [target=arena1] sap
@@ -63,15 +104,37 @@ VER 3 0000000000000062 "A1" "134400"
 /cast [target=arena1] shadowstep
 /cast [target=arena1] cheap shot
 END
-VER 3 0000000000000061 "A2" "132303"
+VER 3 000000000000006D "A2" "INV_Misc_QuestionMark"
 #showtooltip Shadowstep
 /cast [target=arena2] shadowstep
 /cast [target=arena2] sap
+END
+VER 3 0000000000000061 "A2" "136175"
+#showtooltip Blind
+/cast [target=arena2] blind
 END
 VER 3 0000000000000063 "A2" "134400"
 #showtooltip cheap shot
 /cast [target=arena2] shadowstep
 /cast [target=arena2] cheap shot
+END
+VER 3 0000000000000080 "axe" "INV_Misc_QuestionMark"
+#showtooltip Hemorrhage
+/equipslot 16 item:78472:4099
+/equipslot 17 item:77188:4217
+/cast Hemorrhage
+/startattack
+/cast Throw
+/use Loot-A-Rang
+END
+VER 3 0000000000000074 "axe" "INV_Misc_QuestionMark"
+#showtooltip Hemorrhage
+/equipslot 16 item:78472:4099
+/equipslot 17 item:78472:4217
+/cast Hemorrhage
+/startattack
+/cast Throw
+/use Loot-A-Rang
 END
 VER 3 0000000000000065 "belt" "134326"
 #showtooltip 6
@@ -92,10 +155,10 @@ VER 3 0000000000000011 "cat" "132142"
 /equip Catseye Ultra Goggles
 /equipslot 1 Cogspinner Goggles of the Bandit
 END
-VER 3 0000000000000030 "cloak" "135991"
+VER 3 000000000000007E "cloak" "135991"
 /run if not ShowingCloak() then ShowCloak(true) else ShowCloak(false) end
 END
-VER 3 000000000000000C "cloth" "135769"
+VER 3 000000000000007F "cloth" "135769"
 /target Mupsi
 /script SelectGossipAvailableQuest()
 /script CompleteQuest()
@@ -107,6 +170,10 @@ VER 3 0000000000000064 "disp" "236273"
 /equipslot 17 Felstriker
 /startattack
 /cast fan of knives
+END
+VER 3 000000000000004E "dps" "134400"
+#showtooltip Tricks of the trade
+/cast [target=Khyllikki] tricks of the trade
 END
 VER 3 0000000000000052 "eternal" "INV_MISC_QUESTIONMARK"
 /use Crystallized Earth
@@ -142,22 +209,32 @@ VER 3 000000000000003A "flex" "136101"
 /train
 /s D a p Ee bb
 END
-VER 3 000000000000003B "focus" "136175"
-#showtooltip blind
-/cast [target=succubus] Blind
-END
-VER 3 000000000000005E "focus" "236283"
-#showtooltip Tricks of the trade
-/cast [target=focus] tricks of the trade
+VER 3 0000000000000073 "focus" "134400"
+#showtooltip Redirect
+/cast Redirect [target=focus]
+/cast Shadowstep [target=focus]
+/cast Kidney Shot [target=focus]
 END
 VER 3 000000000000003C "focus" "INV_MISC_QUESTIONMARK"
 #showooltip Kick
 /cast [target=focus] Kick
 END
+VER 3 000000000000005E "focus" "236283"
+#showtooltip Tricks of the trade
+/cast [target=focus] tricks of the trade
+END
+VER 3 000000000000003B "focus" "136175"
+#showtooltip blind
+/cast [target=succubus] Blind
+END
 VER 3 000000000000004A "FSK" "INV_MISC_QUESTIONMARK"
 #showtooltip Shadowstep
 /cast [target=focus] Shadowstep
 /cast [target=focus] Kick
+END
+VER 3 0000000000000077 "glove" "134400"
+#showtooltip 10
+/use 10
 END
 VER 3 0000000000000031 "head" "INV_MISC_QUESTIONMARK"
 #showtooltip 1
@@ -233,6 +310,52 @@ VER 3 0000000000000010 "prep" "136121"
 /cast Evasion
 /cast Preparation
 END
+VER 3 0000000000000072 "pve" "INV_Misc_QuestionMark"
+#showtooltip Hemorrhage
+/equipslot 16 item:77945
+/equipslot 17 item:77946
+/cast Hemorrhage
+/startattack
+/cast Throw
+/use Loot-A-Rang
+END
+VER 3 0000000000000081 "pve" "INV_Misc_QuestionMark"
+#showtooltip Hemorrhage
+/equipslot 16 item:77949
+/equipslot 17 item:77950
+/cast Hemorrhage
+/startattack
+/cast Throw
+/use Loot-A-Rang
+END
+VER 3 0000000000000071 "pve" "INV_Misc_QuestionMark"
+#showtooltip Hemorrhage
+/equipslot 16 item:77945
+/equipslot 17 item:77946
+/use Loot-A-Rang
+/cast Hemorrhage
+/startattack
+/cast Throw
+END
+VER 3 0000000000000082 "pvp" "INV_Misc_QuestionMark"
+#showtooltip Hemorrhage
+/use Oozing bag
+/equipslot 16 item:77949
+/equipslot 17 item:77950
+/cast Hemorrhage
+/startattack
+/cast Throw
+/cast shoot
+END
+VER 3 0000000000000084 "pvp" "INV_Misc_QuestionMark"
+#showtooltip Hemorrhage
+/use Oozing bag
+/equipslot 16 item:77945
+/equipslot 17 item:77946
+/cast Hemorrhage
+/startattack
+/cast Throw
+END
 VER 3 000000000000005F "RAID" "135750"
 /run InviteUnit("a");C_Timer.After(.25,function() ConvertToRaid() end)
 END
@@ -240,12 +363,31 @@ VER 3 0000000000000038 "run" "132307"
 /s ‡ p Š
 END
 VER 3 0000000000000066 "RXPTargeting" "Ability_eyeoftheowl"
+//RestedXP Guides - current step has no configured targets
+END
+VER 3 0000000000000076 "RXPTargeting" "132150"
 /targetexact Ag'tor Bloodfist
 /targetexact Weakened Mosshoof Stag
 /targetlasttarget [dead]
 END
 VER 3 000000000000001A "safe" "135956"
 /rw BS safe
+END
+VER 3 0000000000000083 "Sap" "INV_Misc_QuestionMark"
+#showtooltip Sap
+/equipslot 16 item:77949
+/cleartarget
+/targetenemy
+/cast sap
+END
+VER 3 000000000000006F "solo" "INV_Misc_QuestionMark"
+#showtooltip Hemorrhage
+/equipslot 16 item:50692:3789
+/equipslot 17 item:50621:3789
+/cast Hemorrhage
+/startattack
+/cast Throw
+/cast shoot
 END
 VER 3 0000000000000003 "Spit" "132104"
 /spit
@@ -267,6 +409,13 @@ VER 3 000000000000004B "tar" "INV_MISC_QUESTIONMARK"
 /cast shadowstep
 /cast cheap shot
 END
+VER 3 0000000000000070 "TF" "INV_Misc_QuestionMark"
+#showtooltip Hemorrhage
+/equipslot 17 item:19019:2673
+/cast Hemorrhage
+/startattack
+/cast Throw
+END
 VER 3 0000000000000025 "thank" "132098"
 /s Ä 2 ž 1 Š Ä Ÿ Š ÇÍ 11 À ƒ
 END
@@ -274,14 +423,14 @@ VER 3 0000000000000007 "TRAIN" "136154"
 /train
 /s D a p Ee bb
 END
-VER 3 0000000000000058 "trinket" "134400"
-#showtooltip fan of knives
-/use
-END
 VER 3 000000000000001D "trinket" "INV_MISC_QUESTIONMARK"
 #showtooltip 14
 /dismount
 /use 14
+END
+VER 3 0000000000000058 "trinket" "134400"
+#showtooltip fan of knives
+/use
 END
 VER 3 000000000000001E "trinket" "INV_MISC_QUESTIONMARK"
 #showtooltip 13

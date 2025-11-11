@@ -1,16 +1,14 @@
 
 DetailsDataStorage = {
-	[16] = {
-	},
 	[15] = {
 	},
-	["VERSION"] = 5,
-	["mythic_plus"] = {
+	["VERSION"] = 6,
+	["saved_encounters"] = {
 	},
 	[14] = {
 	},
-	["saved_encounters"] = {
+	[16] = {
 	},
-	["Data"] = {
+	["mythic_plus"] = {
 	},
 }
