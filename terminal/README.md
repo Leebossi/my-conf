@@ -1,25 +1,21 @@
-## Install ZSH
+## Setup on a new host
+
+Clone this repo, then run the install script:
 
 ```
-sudo apt install zsh-autosuggestions zsh-syntax-highlighting zsh
+git clone https://github.com/Leebossi/my-conf.git
+cd my-conf/terminal
+./install.sh
 ```
 
-## Install Oh my ZSH
+This installs zsh (via Homebrew on macOS or apt on Debian/Ubuntu), oh-my-zsh,
+the `zsh-autosuggestions` plugin, the `powerlevel10k` theme, and copies this
+repo's [.zshrc](./.zshrc) and [.p10k.zsh](./.p10k.zsh) into `$HOME` (backing up
+any existing files first). It's safe to re-run — already-installed pieces are
+skipped or updated in place.
+
+If zsh isn't your default shell yet, make it so with:
 
 ```
-sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
-```
-
-## Install plugins
-
-- autosuggesions plugin
-
-  ```
-  git clone https://github.com/zsh-users/zsh-autosuggestions.git $ZSH_CUSTOM/plugins/zsh-autosuggestions
-  ```
-
-## Install Theme
-
-```
-git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes/powerlevel10k
+chsh -s $(command -v zsh)
 ```
